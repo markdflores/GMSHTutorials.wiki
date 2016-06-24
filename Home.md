@@ -1,1 +1,3 @@
-Welcome to the GMSHTutorials wiki!
+Are you trying to learn GMSH for some sort of Finite Element Analysis project? Unsure on how to use some of the functionality that GMSH has to offer. The GitHub acts as a repository for most of the projects that I have to perform when analyzing materials. The aim of the project is primarily for composite testing. However, it could span across different disciplines. If you have any questions. Feel free to contact me. If you have any questions on how a particular function works Feel free to contact me. I primarily deal with hexahedral discretization.
+
+I'm barely learning myself. I started this due to the overwhelming lack of online support. Especially when you are tasked with solving complex problems.!
